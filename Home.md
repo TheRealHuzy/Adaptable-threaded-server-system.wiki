@@ -1,4 +1,4 @@
-## Adaptable threaded server system
+## Adaptable-threaded server system
 
 Project description:
 
